@@ -1,0 +1,169 @@
+.logo1{
+    position: fixed;
+    left: 0%;
+    top: 2%;
+    width: 100px;
+    height: auto;
+}
+.menu-hamburguer {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  justify-content: space-between;
+  position: fixed;
+  left: 7%;
+  width: 20px;
+  height: auto;
+  top: 2.5%;
+}
+
+.menu-icon {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #7c7676;;
+}
+
+.nav-menu {
+  display: none;
+  position: absolute;
+  top: 5px;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.nav-menu.show {
+  display: inline;
+}
+
+.nav-menu ul {
+  list-style: none;
+  margin: 5;
+  padding: 10px 20px;
+}
+
+.nav-menu li {
+  margin: 9px 3px
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+}
+
+
+.desc{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Arial', sans-serif;
+    font-size: 1.0rem;
+    text-align: center;
+    width: 60%;
+    color: #c0b0b0;
+    
+}
+
+.voltar1{
+    position: absolute;
+    right: 1%;
+    cursor: pointer;
+    top: 1%;
+
+}
+
+
+.gallery {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: relative;
+  margin-top: 400px;
+    margin-left: 20%;
+    
+}
+
+.gallery:hover {
+  filter: brightness(0.7);
+  transition: filter 0.3s;
+}
+
+/* Adicione ao final do arquivo */
+/* filepath: c:\Portfolio\Projeto\catalog\init.css */
+.img-hover-container {
+  position: relative;
+  display: flex;
+ 
+}
+
+.img-hover-container img {
+  display: flex;
+  border-radius: 10px;
+}
+
+.img-hover-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  font-size: 1.0rem;
+}
+
+.img-hover-container:hover .img-hover-text {
+  opacity: 1;
+}
+
+.motta{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: relative;
+  margin-top: 50px;
+  margin-left: 25%;
+
+}
+
+.motta:hover {
+  filter: brightness(0.7);
+  transition: filter 0.3s;
+}
+
+.motta-container {
+  position: relative;
+  display: flex;
+ 
+}
+
+.motta-hover-container img {
+  display: flex;
+  border-radius: 10px;
+}
+
+.motta-hover-text {
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  font-size: 1.0rem;
+}
+
+.motta-hover-container:hover .motta-hover-text {
+  opacity: 1;
+}

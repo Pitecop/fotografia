@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+}
+
+.imagem-esquerda {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%; /* Ocupa metade da tela */
+    height: 100%;
+    background-image: url("../img/identidade.jpg");
+    background-size: cover; /* Faz a imagem cobrir toda a área do div */
+    background-repeat: no-repeat;
+    background-position: center; /* Centraliza a imagem */
+}   
+
+.marca {
+    position: absolute;
+    left: 70%;
+    padding: 20px;
+    margin-top: 150px;
+    
+    }
+
+.botao {
+    
+    position: absolute;
+    bottom: 20px;
+    left: 70%;
+    background-color: transparent;
+    border-color: rgb(13, 13, 13);
+    border-radius: 15px;
+    padding: 8px 40px;
+    margin-bottom: 150px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    font-size: 1rem;
+
+}

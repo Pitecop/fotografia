@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="init.css">
+    <link href = "initial.js" rel = "script">
+    <title>P O R T F O L I O</title>
+</head>
+
+<body>
+
+    <address><p class="desc">Com o passar dos anos, as únicas coisas realmente colecionáveis são histórias. 
+      cada individualidade é explorada, cada memória é imperdível.
+    </p></address>
+
+
+
+<a class = "voltar1" href="javascript:history.back()">Voltar</a>
+
+
+<!-- Substitua o menu atual por este bloco -->
+<div class="menu-hamburguer">
+  <button class="menu-icon" onclick="toggleMenu()">&#9776;</button>
+  <div class="logo1">
+  <a href="../home/index.html">
+    <img src="../img/logo.png" alt="Logo Identidade" style="width:90px;">
+  </a>
+</div>
+  <nav id="nav-menu" class="nav-menu">
+      <ul>
+          <li><a href="../home/index.html">Home</a></li>
+          <li><a href="../about/sobre.html">Bio</a></li>
+          <li><a href="../catalog/pginicial.html">Catálogo</a></li>
+          <li><a href="../contact/contato.html">Contato</a></li>
+      </ul>
+  </nav>
+</div>
+
+<script>
+function toggleMenu() {
+  var menu = document.getElementById('nav-menu');
+  menu.classList.toggle('show');
+}
+</script>
+
+<div class="gallery">
+  <div class="img-hover-container">
+    <a href="../catalog/casaverde.html">
+      <img src="img/DSC01787.jpg" alt="Imagem 1" width="400" height="500">
+      <span class="img-hover-text">C A S A V E R D E</span>
+    </a>
+  </div>
+  <div class="motta-hover-container">
+    <a href="../catalog/motta.html">
+      <img src="img/motta.jpg" alt="Imagem 2" width="400" height="500">
+      <span class="motta-hover-text">M O T T A</span>
+    </a>
+  </div>
+
+
+
+
+</div>
+
+
+</body>
+
+</html>
